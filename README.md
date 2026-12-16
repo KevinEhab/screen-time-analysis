@@ -4,6 +4,16 @@
 
 A data analysis and machine-learning project that studies daily Instagram and WhatsApp screen-time records over 27 days (26 August – 21 September 2022).
 
+![Screen Time Analysis cover](images/01_cover.png)
+
+## Preview
+
+![Daily usage](images/02_daily_usage.png)
+
+![Relationships](images/03_relationships.png)
+
+![App comparison](images/04_app_comparison.png)
+
 ## What this project does
 
 - Cleans and prepares the dataset (date conversion, app-name standardization, missing-value and duplicate checks).
